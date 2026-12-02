@@ -150,6 +150,7 @@ const trickTutorials = [
     ['Pokio Bomb Snipe', 'https://www.youtube.com/watch?v=855FIgtN84c', "Bowser's", [], ''],
     ['Pokino', 'https://www.youtube.com/watch?v=ehxW3eP14SI', "Bowser's", [], ''],
     // moon
+    ['2DSS (SMOBoi, Recommended)', 'https://www.youtube.com/watch?v=ziamWAOVxoM', 'Moon', [], ''],
     ['2DSS (VGR)', 'https://www.youtube.com/watch?v=VRKlkrRFMh4', 'Moon', [], ''],
     ['2DSS (FT)', 'https://www.youtube.com/watch?v=rrdBo-61Svg', 'Moon', [], ''],
     ['2DSS (Lex)', 'https://www.youtube.com/watch?v=rveuaXyR7u0', 'Moon', [], ''],
