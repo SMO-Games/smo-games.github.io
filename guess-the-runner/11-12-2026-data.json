@@ -350,6 +350,31 @@
     "console": "Switch 2"
   },
   {
+    "name": "MesaSMO",
+    "id": "x3wgo6ej",
+    "country": [
+      "de",
+      "Germany",
+      "DE",
+      "EU"
+    ],
+    "name_colour": "#44BBEE",
+    "best_mb_placement": [
+      13,
+      "w20w1lzd"
+    ],
+    "best_ce_placement": [
+      1,
+      "zd37rjy2"
+    ],
+    "most_recent_run": "2026-11-08",
+    "twitch_handle": null,
+    "twitter_handle": null,
+    "profile_picture": null,
+    "pb": 3418,
+    "console": "Switch 2"
+  },
+  {
     "name": "AdriienSR_",
     "id": "j5gvown8",
     "country": [
@@ -360,7 +385,7 @@
     ],
     "name_colour": "#EF8241",
     "best_mb_placement": [
-      15,
+      16,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -386,7 +411,7 @@
     "name_colour": "#EE4444",
     "best_mb_placement": [
       16,
-      "w20w1lzd"
+      "vdooo3yd"
     ],
     "best_ce_placement": [
       29,
@@ -485,7 +510,7 @@
     ],
     "name_colour": "#EE4444",
     "best_mb_placement": [
-      20,
+      21,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -510,7 +535,7 @@
     ],
     "name_colour": "#44BBEE",
     "best_mb_placement": [
-      21,
+      22,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -575,31 +600,6 @@
     "console": "Switch 2"
   },
   {
-    "name": "MesaSMO",
-    "id": "x3wgo6ej",
-    "country": [
-      "de",
-      "Germany",
-      "DE",
-      "EU"
-    ],
-    "name_colour": "#44BBEE",
-    "best_mb_placement": [
-      24,
-      "wdmw4e42"
-    ],
-    "best_ce_placement": [
-      1,
-      "zd37rjy2"
-    ],
-    "most_recent_run": "2026-11-08",
-    "twitch_handle": null,
-    "twitter_handle": null,
-    "profile_picture": null,
-    "pb": 3453,
-    "console": "Switch 2"
-  },
-  {
     "name": "TobyTech",
     "id": "kj90l4rj",
     "country": [
@@ -610,7 +610,7 @@
     ],
     "name_colour": "#09B876",
     "best_mb_placement": [
-      24,
+      25,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -989,7 +989,7 @@
       "vdooqjod"
     ],
     "best_ce_placement": [
-      1,
+      2,
       "z2746542"
     ],
     "most_recent_run": "2026-08-17",
