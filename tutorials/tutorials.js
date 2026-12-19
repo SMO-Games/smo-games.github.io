@@ -136,6 +136,7 @@ const trickTutorials = [
     ['Cheese', 'https://www.youtube.com/watch?v=Gr3POL3kx4Y', 'Luncheon', [], ''],
     ['Cookatiel', 'https://www.youtube.com/watch?v=wkEc5PgL8JY', 'Luncheon', [], ''],
     ["Volcano Cave Crusin'", 'https://www.youtube.com/watch?v=xXuo33a-iF0', 'Luncheon', [], ''],
+    ["Lava Islands Subarea", 'https://www.youtube.com/watch?v=G-MGNnDJeEw', 'Luncheon', [], ''],
     ['Light the Far Off Lanterns', 'https://www.youtube.com/watch?v=gBDn0VjCPgk', 'Luncheon', [], ''],
     ['Mountain Moon Backup', 'https://www.youtube.com/watch?v=eBsrdVUMsBY', 'Luncheon', [], ''],
     ['Turnip Clip', 'https://www.youtube.com/watch?v=6Npe8KffTPg', 'Luncheon', [], ''],
@@ -248,7 +249,7 @@ for(let i = 0; i < allSections.length; i++){
     currentSection = allSections[i];
     for(let tutorial of allTutorials[i]){
         newVideo = document.createElement("div");
-        newVideo.innerHTML = `<a href="${tutorial[1]}"><img src="https://img.youtube.com/vi/${tutorial[1].replace("https://www.youtube.com/watch?v=", "")}/mqdefault.jpg" alt="${tutorial[0]}"></a><h3>${tutorial[0]}</h3>`;
+        newVideo.innerHTML = `<a href="${tutorial[1]}" target="_blank"><img src="https://img.youtube.com/vi/${tutorial[1].replace("https://www.youtube.com/watch?v=", "")}/mqdefault.jpg" alt="${tutorial[0]}"></a><h3>${tutorial[0]}</h3>`;
         currentSection.appendChild(newVideo);
     }
 }
@@ -278,7 +279,7 @@ for(let kingdom of kingdoms){
 for(let tutorial of trickTutorials){
     currentSection = document.getElementById(`tricks-${tutorial[2]}-videos`);
     newVideo = document.createElement("div");
-    newVideo.innerHTML = `<a href="${tutorial[1]}"><img src="https://img.youtube.com/vi/${tutorial[1].replace("https://www.youtube.com/watch?v=", "")}/mqdefault.jpg" alt="${tutorial[0]}"></a><h3>${tutorial[0]}</h3>`;
+    newVideo.innerHTML = `<a href="${tutorial[1]}" target="_blank"><img src="https://img.youtube.com/vi/${tutorial[1].replace("https://www.youtube.com/watch?v=", "")}/mqdefault.jpg" alt="${tutorial[0]}"></a><h3>${tutorial[0]}</h3>`;
     currentSection.appendChild(newVideo);
 }
 
