@@ -199,6 +199,7 @@ const trickTutorials = [
 const movementTutorials = [
     ["Tomshi Movement Guide", "https://www.youtube.com/watch?v=Hmb5GL_iHYg", "Misc", [], ""],
     ["Smallant Movement Guide", "https://www.youtube.com/watch?v=F7HZT2lmL04", "Misc", [], ""],
+    ["Advanced Movement Guide", "https://www.youtube.com/watch?v=d4xn3dIogE0", "Misc", [], ""],
     ["Roll Cancel (PotatoGodOverlord)", "https://www.youtube.com/watch?v=rfsfuJLsq-o", "Misc", [], ""],
     ["Roll Cancel (Tomshi)", "https://www.youtube.com/watch?v=jxBLciZ2EQM", "Misc", [], ""],
     ["Vectoring", "https://www.youtube.com/watch?v=LnCwU7pYkso", "Misc", [], ""],
