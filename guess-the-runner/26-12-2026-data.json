@@ -1060,7 +1060,7 @@
     ],
     "name_colour": "#44BBEE",
     "best_mb_placement": [
-      16,
+      17,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -1175,6 +1175,31 @@
     "console": "Switch 2"
   },
   {
+    "name": "Zack_207",
+    "id": "jo3l3o0j",
+    "country": [
+      "us",
+      "United States",
+      "US",
+      "aN"
+    ],
+    "name_colour": "#EE4444",
+    "best_mb_placement": [
+      4,
+      "vdooqjod"
+    ],
+    "best_ce_placement": [
+      2,
+      "wk6oz5rk"
+    ],
+    "most_recent_run": "2026-12-05",
+    "twitch_handle": "zack_207",
+    "twitter_handle": "Gamer207",
+    "profile_picture": null,
+    "pb": 3504,
+    "console": "Switch 2"
+  },
+  {
     "name": "SMOgamer11000",
     "id": "jnp30zw8",
     "country": [
@@ -1285,7 +1310,7 @@
     ],
     "name_colour": "#6666EE",
     "best_mb_placement": [
-      51,
+      52,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -1300,31 +1325,6 @@
     "console": "Switch 2"
   },
   {
-    "name": "Zack_207",
-    "id": "jo3l3o0j",
-    "country": [
-      "us",
-      "United States",
-      "US",
-      "aN"
-    ],
-    "name_colour": "#EE4444",
-    "best_mb_placement": [
-      4,
-      "vdooqjod"
-    ],
-    "best_ce_placement": [
-      2,
-      "wk6oz5rk"
-    ],
-    "most_recent_run": "2026-11-10",
-    "twitch_handle": "zack_207",
-    "twitter_handle": "Gamer207",
-    "profile_picture": null,
-    "pb": 3516,
-    "console": "Switch 2"
-  },
-  {
     "name": "Milovan31",
     "id": "8gz9p52j",
     "country": [
@@ -1335,7 +1335,7 @@
     ],
     "name_colour": "#EE2222",
     "best_mb_placement": [
-      53,
+      54,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -1485,7 +1485,7 @@
     ],
     "name_colour": "#F0C03E",
     "best_mb_placement": [
-      33,
+      34,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -1585,7 +1585,7 @@
     ],
     "name_colour": "#FFB3F3",
     "best_mb_placement": [
-      38,
+      39,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -2060,7 +2060,7 @@
     ],
     "name_colour": "#6666EE",
     "best_mb_placement": [
-      41,
+      42,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -2185,7 +2185,7 @@
     ],
     "name_colour": "#44BBEE",
     "best_mb_placement": [
-      14,
+      15,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -2217,7 +2217,7 @@
       2,
       "q25zmxj2"
     ],
-    "most_recent_run": "2026-11-11",
+    "most_recent_run": "2026-12-05",
     "twitch_handle": null,
     "twitter_handle": null,
     "profile_picture": "https://www.speedrun.com/static/user/jmzdln4x/image?v=0778c99",
@@ -2510,7 +2510,7 @@
     ],
     "name_colour": "#A010A0",
     "best_mb_placement": [
-      43,
+      44,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -3025,6 +3025,31 @@
     "console": "Switch 1"
   },
   {
+    "name": "jakisimi",
+    "id": "xzyd0d4j",
+    "country": [
+      "de",
+      "Germany",
+      "DE",
+      "EU"
+    ],
+    "name_colour": "#C279E5",
+    "best_mb_placement": [
+      81,
+      "vdooqjod"
+    ],
+    "best_ce_placement": [
+      45,
+      "zd37rjy2"
+    ],
+    "most_recent_run": "2026-11-11",
+    "twitch_handle": null,
+    "twitter_handle": null,
+    "profile_picture": "https://www.speedrun.com/static/user/xzyd0d4j/image?v=2fb7a98",
+    "pb": 3590,
+    "console": "Switch 1"
+  },
+  {
     "name": "Lusterris",
     "id": "y8ddzom8",
     "country": [
@@ -3035,7 +3060,7 @@
     ],
     "name_colour": "#44BBEE",
     "best_mb_placement": [
-      75,
+      76,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -3060,7 +3085,7 @@
     ],
     "name_colour": "#44BBEE",
     "best_mb_placement": [
-      122,
+      123,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -3085,7 +3110,7 @@
     ],
     "name_colour": "#EE2222",
     "best_mb_placement": [
-      36,
+      37,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -3110,7 +3135,7 @@
     ],
     "name_colour": "#44BBEE",
     "best_mb_placement": [
-      125,
+      126,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -3135,7 +3160,7 @@
     ],
     "name_colour": "#A010A0",
     "best_mb_placement": [
-      126,
+      127,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -3185,7 +3210,7 @@
     ],
     "name_colour": "#8AC951",
     "best_mb_placement": [
-      126,
+      127,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -3385,7 +3410,7 @@
     ],
     "name_colour": "#A010A0",
     "best_mb_placement": [
-      135,
+      136,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -3410,7 +3435,7 @@
     ],
     "name_colour": "#EE2222",
     "best_mb_placement": [
-      62,
+      63,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -3460,7 +3485,7 @@
     ],
     "name_colour": "#8AC951",
     "best_mb_placement": [
-      138,
+      139,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -3485,7 +3510,7 @@
     ],
     "name_colour": "#EF8241",
     "best_mb_placement": [
-      85,
+      86,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -3535,7 +3560,7 @@
     ],
     "name_colour": "#A010A0",
     "best_mb_placement": [
-      101,
+      102,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -3550,31 +3575,6 @@
     "console": "Switch 1"
   },
   {
-    "name": "jakisimi",
-    "id": "xzyd0d4j",
-    "country": [
-      "de",
-      "Germany",
-      "DE",
-      "EU"
-    ],
-    "name_colour": "#C279E5",
-    "best_mb_placement": [
-      81,
-      "vdooqjod"
-    ],
-    "best_ce_placement": [
-      45,
-      "zd37rjy2"
-    ],
-    "most_recent_run": "2026-11-09",
-    "twitch_handle": null,
-    "twitter_handle": null,
-    "profile_picture": "https://www.speedrun.com/static/user/xzyd0d4j/image?v=2fb7a98",
-    "pb": 3609,
-    "console": "Switch 1"
-  },
-  {
     "name": "Millergrov3",
     "id": "jmp1ddzj",
     "country": [
@@ -3585,7 +3585,7 @@
     ],
     "name_colour": "#A010A0",
     "best_mb_placement": [
-      100,
+      101,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -3660,7 +3660,7 @@
     ],
     "name_colour": "#6666EE",
     "best_mb_placement": [
-      89,
+      90,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -3710,7 +3710,7 @@
     ],
     "name_colour": "#8AC951",
     "best_mb_placement": [
-      19,
+      20,
       "w20w1lzd"
     ],
     "best_ce_placement": [
