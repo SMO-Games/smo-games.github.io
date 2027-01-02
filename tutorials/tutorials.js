@@ -101,6 +101,7 @@ const trickTutorials = [
     ['Nut Clip Rhythm (Tischel)', 'https://www.youtube.com/watch?v=Kig1JG7vP-U', 'Wooded', [], ''],
     // cloud
     ['Fast Hats', 'https://www.youtube.com/watch?v=S7_ixtYcQdg', 'Cloud', [], ''],
+    ['Cloud Boost', 'https://www.youtube.com/watch?v=L7p00tNXvLc', 'Cloud', [], ''],
     // lost
     ['Cage Triple', 'https://www.youtube.com/watch?v=Guzq0h8gDYM', 'Lost', [], ''],
     ['TNT', 'https://www.youtube.com/watch?v=6XGluvVwz48', 'Lost', [], ''],
