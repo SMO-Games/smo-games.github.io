@@ -800,6 +800,31 @@
     "console": "Switch 2"
   },
   {
+    "name": "reyalsdiorteM",
+    "id": "kj9kdyv8",
+    "country": [
+      "us",
+      "United States",
+      "US",
+      "aN"
+    ],
+    "name_colour": "#FFB3F3",
+    "best_mb_placement": [
+      33,
+      "w20w1lzd"
+    ],
+    "best_ce_placement": [
+      24,
+      "5dw747ek"
+    ],
+    "most_recent_run": "2026-10-31",
+    "twitch_handle": "reyalsdiorteM",
+    "twitter_handle": "reyalsdiorteM",
+    "profile_picture": "https://www.speedrun.com/static/user/kj9kdyv8/image?v=1d7ce85",
+    "pb": 3467,
+    "console": "Switch 2"
+  },
+  {
     "name": "SMOdavidTM",
     "id": "o8697558",
     "country": [
@@ -810,7 +835,7 @@
     ],
     "name_colour": "#F772C5",
     "best_mb_placement": [
-      33,
+      34,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -885,8 +910,8 @@
     ],
     "name_colour": "#6666EE",
     "best_mb_placement": [
-      35,
-      "w20w1lzd"
+      36,
+      "wdmw4e42"
     ],
     "best_ce_placement": [
       3,
@@ -898,6 +923,31 @@
     "profile_picture": "https://www.speedrun.com/static/user/j0n2ew98/image?v=f57f011",
     "pb": 3471,
     "console": "Switch 1"
+  },
+  {
+    "name": "The_H_Pandin",
+    "id": "xk3md7m8",
+    "country": [
+      "es",
+      "Spain",
+      "ES",
+      "EU"
+    ],
+    "name_colour": "#09B876",
+    "best_mb_placement": [
+      7,
+      "wdmw4e42"
+    ],
+    "best_ce_placement": [
+      5,
+      "z2746542"
+    ],
+    "most_recent_run": "2026-09-12",
+    "twitch_handle": "the_h_pandin",
+    "twitter_handle": null,
+    "profile_picture": "https://www.speedrun.com/static/user/xk3md7m8/image?v=1b92e25",
+    "pb": 3474,
+    "console": "Switch 2"
   },
   {
     "name": "anttosr",
@@ -967,7 +1017,7 @@
       3,
       "z2746542"
     ],
-    "most_recent_run": "2026-10-31",
+    "most_recent_run": "2026-11-20",
     "twitch_handle": "sa1102smo",
     "twitter_handle": null,
     "profile_picture": "https://www.speedrun.com/static/user/j2qy71pj/image?v=d48799d",
@@ -1000,28 +1050,28 @@
     "console": "Switch 2"
   },
   {
-    "name": "The_H_Pandin",
-    "id": "xk3md7m8",
+    "name": "wallonice",
+    "id": "j5w7oewj",
     "country": [
-      "es",
-      "Spain",
-      "ES",
+      "nl",
+      "Netherlands",
+      "NL",
       "EU"
     ],
-    "name_colour": "#09B876",
+    "name_colour": "#F772C5",
     "best_mb_placement": [
-      7,
-      "wdmw4e42"
+      43,
+      "w20w1lzd"
     ],
     "best_ce_placement": [
-      5,
-      "z2746542"
+      null,
+      null
     ],
-    "most_recent_run": "2025-07-27",
-    "twitch_handle": "the_h_pandin",
+    "most_recent_run": "2026-12-06",
+    "twitch_handle": null,
     "twitter_handle": null,
-    "profile_picture": "https://www.speedrun.com/static/user/xk3md7m8/image?v=1b92e25",
-    "pb": 3479,
+    "profile_picture": "https://www.speedrun.com/static/user/j5w7oewj/image?v=1d860e1",
+    "pb": 3483,
     "console": "Switch 2"
   },
   {
@@ -1110,7 +1160,7 @@
     ],
     "name_colour": "#EF8241",
     "best_mb_placement": [
-      45,
+      47,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -1160,7 +1210,7 @@
     ],
     "name_colour": "#44BBEE",
     "best_mb_placement": [
-      41,
+      42,
       "vdooqjod"
     ],
     "best_ce_placement": [
@@ -1335,11 +1385,11 @@
     ],
     "name_colour": "#6666EE",
     "best_mb_placement": [
-      53,
+      55,
       "w20w1lzd"
     ],
     "best_ce_placement": [
-      140,
+      141,
       "7kjp3wzk"
     ],
     "most_recent_run": "2026-10-30",
@@ -1360,7 +1410,7 @@
     ],
     "name_colour": "#EE2222",
     "best_mb_placement": [
-      55,
+      57,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -1410,7 +1460,7 @@
     ],
     "name_colour": "#44BBEE",
     "best_mb_placement": [
-      57,
+      59,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -1460,7 +1510,7 @@
     ],
     "name_colour": "#F772C5",
     "best_mb_placement": [
-      59,
+      61,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -1535,7 +1585,7 @@
     ],
     "name_colour": "#FFB3F3",
     "best_mb_placement": [
-      62,
+      64,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -1610,7 +1660,7 @@
     ],
     "name_colour": "#EE2222",
     "best_mb_placement": [
-      64,
+      66,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -1625,31 +1675,6 @@
     "console": "Switch 2"
   },
   {
-    "name": "reyalsdiorteM",
-    "id": "kj9kdyv8",
-    "country": [
-      "us",
-      "United States",
-      "US",
-      "aN"
-    ],
-    "name_colour": "#FFB3F3",
-    "best_mb_placement": [
-      56,
-      "vdooo3yd"
-    ],
-    "best_ce_placement": [
-      24,
-      "5dw747ek"
-    ],
-    "most_recent_run": "2021-12-25",
-    "twitch_handle": "reyalsdiorteM",
-    "twitter_handle": "reyalsdiorteM",
-    "profile_picture": "https://www.speedrun.com/static/user/kj9kdyv8/image?v=1d7ce85",
-    "pb": 3536,
-    "console": "Switch 1"
-  },
-  {
     "name": "connewitz",
     "id": "8637pdq8",
     "country": [
@@ -1660,7 +1685,7 @@
     ],
     "name_colour": "#EE4444",
     "best_mb_placement": [
-      66,
+      68,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -1685,7 +1710,7 @@
     ],
     "name_colour": "#44BBEE",
     "best_mb_placement": [
-      68,
+      69,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -1710,7 +1735,7 @@
     ],
     "name_colour": "#B8B8B8",
     "best_mb_placement": [
-      45,
+      46,
       "vdooqjod"
     ],
     "best_ce_placement": [
@@ -1735,7 +1760,7 @@
     ],
     "name_colour": "#A010A0",
     "best_mb_placement": [
-      70,
+      71,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -1785,7 +1810,7 @@
     ],
     "name_colour": "#EE2222",
     "best_mb_placement": [
-      72,
+      73,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -1835,7 +1860,7 @@
     ],
     "name_colour": "#C279E5",
     "best_mb_placement": [
-      74,
+      75,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -1860,7 +1885,7 @@
     ],
     "name_colour": "#6666EE",
     "best_mb_placement": [
-      75,
+      76,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -1885,7 +1910,7 @@
     ],
     "name_colour": "#A010A0",
     "best_mb_placement": [
-      76,
+      77,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -1910,7 +1935,7 @@
     ],
     "name_colour": "#6666EE",
     "best_mb_placement": [
-      76,
+      77,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -1935,7 +1960,7 @@
     ],
     "name_colour": "#249BCE",
     "best_mb_placement": [
-      76,
+      77,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -1960,7 +1985,7 @@
     ],
     "name_colour": "#6666EE",
     "best_mb_placement": [
-      79,
+      80,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -2010,7 +2035,7 @@
     ],
     "name_colour": "#44BBEE",
     "best_mb_placement": [
-      51,
+      52,
       "vdooqjod"
     ],
     "best_ce_placement": [
@@ -2025,6 +2050,31 @@
     "console": "Switch 1"
   },
   {
+    "name": "BigCheese",
+    "id": "98rky4qx",
+    "country": [
+      "us",
+      "United States",
+      "US",
+      "aN"
+    ],
+    "name_colour": "#C279E5",
+    "best_mb_placement": [
+      51,
+      "vdooo3yd"
+    ],
+    "best_ce_placement": [
+      21,
+      "7kjp3wzk"
+    ],
+    "most_recent_run": "2026-11-24",
+    "twitch_handle": "BigCheeseSR",
+    "twitter_handle": null,
+    "profile_picture": "https://www.speedrun.com/static/user/98rky4qx/image?v=7fd0077",
+    "pb": 3558,
+    "console": "Switch 2"
+  },
+  {
     "name": "Xylex",
     "id": "81m2nz58",
     "country": [
@@ -2035,7 +2085,7 @@
     ],
     "name_colour": "#FFB3F3",
     "best_mb_placement": [
-      82,
+      84,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -2360,7 +2410,7 @@
     ],
     "name_colour": "#C279E5",
     "best_mb_placement": [
-      95,
+      97,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -2435,7 +2485,7 @@
     ],
     "name_colour": "#6666EE",
     "best_mb_placement": [
-      98,
+      100,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -2475,31 +2525,6 @@
     "console": "Switch 1"
   },
   {
-    "name": "wallonice",
-    "id": "j5w7oewj",
-    "country": [
-      "nl",
-      "Netherlands",
-      "NL",
-      "EU"
-    ],
-    "name_colour": "#F772C5",
-    "best_mb_placement": [
-      98,
-      "w20w1lzd"
-    ],
-    "best_ce_placement": [
-      null,
-      null
-    ],
-    "most_recent_run": "2026-10-25",
-    "twitch_handle": null,
-    "twitter_handle": null,
-    "profile_picture": "https://www.speedrun.com/static/user/j5w7oewj/image?v=1d860e1",
-    "pb": 3573,
-    "console": "Switch 2"
-  },
-  {
     "name": "Lazyr11",
     "id": "j2pq3e68",
     "country": [
@@ -2510,7 +2535,7 @@
     ],
     "name_colour": "#44BBEE",
     "best_mb_placement": [
-      101,
+      102,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -2560,7 +2585,7 @@
     ],
     "name_colour": "#44BBEE",
     "best_mb_placement": [
-      103,
+      104,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -2573,31 +2598,6 @@
     "profile_picture": "https://www.speedrun.com/static/user/j0n564w8/image?v=60eb844",
     "pb": 3578,
     "console": "Switch 1"
-  },
-  {
-    "name": "BigCheese",
-    "id": "98rky4qx",
-    "country": [
-      "us",
-      "United States",
-      "US",
-      "aN"
-    ],
-    "name_colour": "#C279E5",
-    "best_mb_placement": [
-      51,
-      "vdooo3yd"
-    ],
-    "best_ce_placement": [
-      21,
-      "7kjp3wzk"
-    ],
-    "most_recent_run": "2026-05-30",
-    "twitch_handle": "BigCheeseSR",
-    "twitter_handle": null,
-    "profile_picture": "https://www.speedrun.com/static/user/98rky4qx/image?v=7fd0077",
-    "pb": 3578,
-    "console": "Switch 2"
   },
   {
     "name": "LilKirbs",
@@ -2664,8 +2664,8 @@
       "wdmw4e42"
     ],
     "best_ce_placement": [
-      14,
-      "rklr3lrk"
+      15,
+      "7kj3wl42"
     ],
     "most_recent_run": "2026-08-19",
     "twitch_handle": null,
@@ -2860,7 +2860,7 @@
     ],
     "name_colour": "#44BBEE",
     "best_mb_placement": [
-      66,
+      67,
       "vdooqjod"
     ],
     "best_ce_placement": [
@@ -3060,7 +3060,7 @@
     ],
     "name_colour": "#C279E5",
     "best_mb_placement": [
-      81,
+      82,
       "vdooqjod"
     ],
     "best_ce_placement": [
@@ -3250,6 +3250,31 @@
     "console": "Switch 2"
   },
   {
+    "name": "neooosr",
+    "id": "x77247yx",
+    "country": [
+      "de",
+      "Germany",
+      "DE",
+      "EU"
+    ],
+    "name_colour": "#44BBEE",
+    "best_mb_placement": [
+      65,
+      "wdmw4e42"
+    ],
+    "best_ce_placement": [
+      68,
+      "xd1g8zrd"
+    ],
+    "most_recent_run": "2026-12-02",
+    "twitch_handle": null,
+    "twitter_handle": null,
+    "profile_picture": null,
+    "pb": 3594,
+    "console": "Switch 2"
+  },
+  {
     "name": "Nick_smo_",
     "id": "xz7mmn9j",
     "country": [
@@ -3400,6 +3425,31 @@
     "console": "Switch 2"
   },
   {
+    "name": "Millergrov3",
+    "id": "jmp1ddzj",
+    "country": [
+      "ca",
+      "Canada",
+      "CA",
+      "aN"
+    ],
+    "name_colour": "#A010A0",
+    "best_mb_placement": [
+      101,
+      "w20w1lzd"
+    ],
+    "best_ce_placement": [
+      99,
+      "7kjp3wzk"
+    ],
+    "most_recent_run": "2026-11-28",
+    "twitch_handle": "millergrov3",
+    "twitter_handle": "divine",
+    "profile_picture": "https://www.speedrun.com/static/user/jmp1ddzj/image?v=9eb81cb",
+    "pb": 3596,
+    "console": "Switch 1"
+  },
+  {
     "name": "Nicro",
     "id": "kj95m2n8",
     "country": [
@@ -3410,7 +3460,7 @@
     ],
     "name_colour": "#EE4444",
     "best_mb_placement": [
-      59,
+      60,
       "vdooqjod"
     ],
     "best_ce_placement": [
@@ -3435,7 +3485,7 @@
     ],
     "name_colour": "#A010A0",
     "best_mb_placement": [
-      137,
+      139,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -3510,7 +3560,7 @@
     ],
     "name_colour": "#8AC951",
     "best_mb_placement": [
-      140,
+      142,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -3600,31 +3650,6 @@
     "console": "Switch 1"
   },
   {
-    "name": "Millergrov3",
-    "id": "jmp1ddzj",
-    "country": [
-      "ca",
-      "Canada",
-      "CA",
-      "aN"
-    ],
-    "name_colour": "#A010A0",
-    "best_mb_placement": [
-      101,
-      "w20w1lzd"
-    ],
-    "best_ce_placement": [
-      99,
-      "7kjp3wzk"
-    ],
-    "most_recent_run": "2026-09-16",
-    "twitch_handle": "millergrov3",
-    "twitter_handle": "divine",
-    "profile_picture": "https://www.speedrun.com/static/user/jmp1ddzj/image?v=9eb81cb",
-    "pb": 3610,
-    "console": "Switch 1"
-  },
-  {
     "name": "shobo",
     "id": "o861e73j",
     "country": [
@@ -3635,7 +3660,7 @@
     ],
     "name_colour": "#6666EE",
     "best_mb_placement": [
-      146,
+      147,
       "w20w1lzd"
     ],
     "best_ce_placement": [
@@ -3648,6 +3673,31 @@
     "profile_picture": null,
     "pb": 3611,
     "console": "Switch 1"
+  },
+  {
+    "name": "Snitch",
+    "id": "5j55mozj",
+    "country": [
+      "us",
+      "United States",
+      "US",
+      "aN"
+    ],
+    "name_colour": "#44BBEE",
+    "best_mb_placement": [
+      106,
+      "wk6719ed"
+    ],
+    "best_ce_placement": [
+      1,
+      "z2746542"
+    ],
+    "most_recent_run": "2026-11-21",
+    "twitch_handle": "snitch_smo",
+    "twitter_handle": "snitch_smo",
+    "profile_picture": "https://www.speedrun.com/static/user/5j55mozj/image?v=0a586a7",
+    "pb": 3611,
+    "console": "Switch 2"
   },
   {
     "name": "miiwii",
@@ -3723,55 +3773,5 @@
     "profile_picture": "https://www.speedrun.com/static/user/68w2g448/image?v=a74c906",
     "pb": 3616,
     "console": "Switch 1"
-  },
-  {
-    "name": "Suisaiga",
-    "id": "dx3rd37x",
-    "country": [
-      "be",
-      "Belgium",
-      "BE",
-      "EU"
-    ],
-    "name_colour": "#8AC951",
-    "best_mb_placement": [
-      20,
-      "w20w1lzd"
-    ],
-    "best_ce_placement": [
-      null,
-      null
-    ],
-    "most_recent_run": "2019-05-06",
-    "twitch_handle": "suisaigaw",
-    "twitter_handle": "Suisaiga_smo",
-    "profile_picture": "https://www.speedrun.com/static/user/dx3rd37x/image?v=f4f2919",
-    "pb": 3617,
-    "console": "Switch 1"
-  },
-  {
-    "name": "neooosr",
-    "id": "x77247yx",
-    "country": [
-      "de",
-      "Germany",
-      "DE",
-      "EU"
-    ],
-    "name_colour": "#44BBEE",
-    "best_mb_placement": [
-      65,
-      "wdmw4e42"
-    ],
-    "best_ce_placement": [
-      68,
-      "xd1g8zrd"
-    ],
-    "most_recent_run": "2026-08-21",
-    "twitch_handle": null,
-    "twitter_handle": null,
-    "profile_picture": null,
-    "pb": 3617,
-    "console": "Switch 2"
   }
 ]
